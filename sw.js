@@ -5,7 +5,7 @@
    Strategy: network first (always fresh when online), cache as offline fallback. */
 
 const PREFIX = 'pwa-icon-forge-';
-const CACHE = PREFIX + 'v1';
+const CACHE = PREFIX + 'v2';
 const SHELL = [
   './',
   './index.html',
